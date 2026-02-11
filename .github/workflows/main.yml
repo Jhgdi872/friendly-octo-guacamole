@@ -34,8 +34,8 @@ jobs:
         shell: powershell
         run: |
           Write-Host "---------------------------------------------------"
-          Write-Host "RDP Host: zdpmlrbom.localto.net"
-          Write-Host "RDP Port: 4999 (Check your dashboard if port changes)"
+          Write-Host "RDP Host: yg2omv9yp.localto.net"
+          Write-Host "RDP Port: 8827 (Check your dashboard if port changes)"
           Write-Host "User: runneradmin / SysOperator"
           Write-Host "Pass: (Your Secret PS)"
           Write-Host "---------------------------------------------------"
@@ -48,8 +48,8 @@ jobs:
               Write-Host "Establishing SSH Tunnel... (Attempt: $retryCount)"
               
               try {
-                  # ভিন্ন সার্ভার ও পোর্ট (4999) ব্যবহার করা হয়েছে:
-                  ssh -o ServerAliveInterval=60 -o ServerAliveCountMax=3 -o StrictHostKeyChecking=no -p 223 pq7Zu2VrkOFvHx93IatMZfXJgk76xp9FM5GHWQCgD4Jq--yf8vI28Vy-9VczyNHT2TLS_EqNizZEjHDt9rZ3sA@zdpmlrbom.localto.net -R4999:127.0.0.1:3389 -N
+                  # আপনার দেওয়া নতুন SSH টি এখানে বসানো হয়েছে:
+                  ssh -o ServerAliveInterval=60 -o ServerAliveCountMax=3 -o StrictHostKeyChecking=no -p 223 1rY2Fo1xuGe1mcEk1FHXmnGBN_c58IyzM7KylJxVYh0Rbj2U1twv_qnG9-xafwuqoorACDYnpOzPaYCQUYyQJg@yg2omv9yp.localto.net -R8827:127.0.0.1:3389 -N
               }
               catch {
                   Write-Host "SSH Error occurred: $_"
